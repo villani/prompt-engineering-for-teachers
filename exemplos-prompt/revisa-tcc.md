@@ -1,0 +1,1 @@
+Alisson quer seguir com a modalidade de artigo científico. Analise o trabalho que ele produziu. Veja se está aderente ao guia de orientações de artigos. Verifique se o conteúdo de cada seção condiz com o título definido para a respectiva seção. Verifique se as citações foram feitas adequadamente. Relacione todas as observações encontradas.
